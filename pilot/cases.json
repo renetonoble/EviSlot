@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cat-yes",
+    "image": "cat-yes.png",
+    "question": "Is there a cat?",
+    "expected": "yes"
+  },
+  {
+    "id": "cat-no",
+    "image": "cat-no.png",
+    "question": "Is there a cat?",
+    "expected": "no"
+  },
+  {
+    "id": "chair-yes",
+    "image": "chair-yes.png",
+    "question": "Is there a chair?",
+    "expected": "yes"
+  },
+  {
+    "id": "chair-no",
+    "image": "chair-no.png",
+    "question": "Is there a chair?",
+    "expected": "no"
+  },
+  {
+    "id": "ball-yes",
+    "image": "ball-yes.png",
+    "question": "Is there a ball?",
+    "expected": "yes"
+  },
+  {
+    "id": "ball-no",
+    "image": "ball-no.png",
+    "question": "Is there a ball?",
+    "expected": "no"
+  }
+]
