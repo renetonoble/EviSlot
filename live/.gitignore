@@ -1,0 +1,13 @@
+.venv/
+weights/
+logs/
+__pycache__/
+*.pyc
+*.part
+*.whl
+.env*
+verification/
+examples/
+*.safetensors
+*.bin
+*.gguf

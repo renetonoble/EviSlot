@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EviSlot Live · Visual question answering</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="bar"><div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>EviSlot <small>LIVE</small></div>
+<div class="barinfo"><span id="status">Checking local model…</span><button id="about">How it works ↗</button></div></div></header>
+<main>
+<section class="heading"><div><div class="label">Visual question answering</div><h1>Ask about an image</h1></div>
+<div class="private"><span class="lock" aria-hidden="true"></span> Local inference · No cloud upload</div></section>
+<div class="workspace">
+<section class="panel photo">
+<div class="row"><h2>Image</h2><button id="replace" hidden>Change image ↻</button></div>
+<input type="file" accept="image/*" id="upload" hidden>
+<div id="zone">
+<button id="pick"><span class="uploadIcon"><svg viewBox="0 0 24 24" width="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>
+<strong>Drop an image here</strong><span>or paste an image from the clipboard</span><b>Choose image</b><small>JPEG, PNG, WebP and other browser images · 25 MB max</small></button>
+<canvas id="canvas" hidden aria-label="Uploaded image and evidence overlay"></canvas></div>
+<div class="tabs" id="tabs"><button data-view="Original" class="on">Original</button><button data-view="Heatmap" disabled>Heatmap</button><button data-view="Selected" disabled>Selected</button><button data-view="Detection" disabled>Detection</button><button data-view="Restored" disabled>Restored</button></div>
+<p class="muted" id="legend">Your photo stays on this computer. Choose a file to begin.</p>
+</section>
+<div class="stack">
+<section class="panel prompt">
+<label class="row" for="question"><h2>Question</h2><span id="limit">0 / 1000</span></label>
+<textarea id="question" rows="3" maxlength="1000" placeholder="What is happening in this picture?"></textarea>
+<div class="chips"><button>Describe the scene.</button><button>What colors stand out?</button><button>Is there a person?</button></div>
+<p class="compare">Runs the full image and an adaptive masked view on this laptop.</p>
+<button id="ask" class="primary" disabled>Ask EviSlot <span>→</span></button>
+<div id="progress" hidden role="status"></div><div id="error" hidden role="alert"></div>
+</section>
+<section class="panel response" aria-live="polite"><div class="row"><h2>Full-image answer</h2><span class="tag">Qwen3-VL · 2B</span></div>
+<div id="answer" class="empty">Your model’s answer will appear here.</div>
+<div class="row foot"><span id="timing"></span><button id="export" hidden>Save trace ↓</button></div></section>
+</div></div>
+<section class="panel science"><div class="row"><h2>Evidence trail</h2><span class="muted">Research prototype</span></div>
+<div class="stages">
+<article><div class="label">RQ1 · Select</div><h3>Patch ranking</h3><div id="select"></div></article>
+<article><div class="label">RQ2 · Align</div><h3>Query → regions</h3><div id="link"></div></article>
+<article><div class="label">RQ3 · Check</div><h3>Independent check</h3><div id="check"></div></article>
+<article><div class="label">RQ4 · Recover</div><h3>Retry decision</h3><div id="result"></div></article>
+</div></section>
+<details class="panel prior"><summary>Earlier T4 pilot · Did recovery reduce errors?</summary>
+<p>Recorded LLaVA 1.5 7B results on synthetic drawings. These are separate from your live upload and used a fixed four-tile mask.</p>
+<table><thead><tr><th>Condition</th><th>Centered</th><th>Off-center</th></tr></thead><tbody>
+<tr><td>Full image</td><td>6/6</td><td>11/12</td></tr>
+<tr><td>Fixed center</td><td>—</td><td>12/12</td></tr>
+<tr><td>CLIP top four</td><td>6/6</td><td>12/12</td></tr>
+<tr><td>CLIP + ranked recovery</td><td>6/6</td><td>11/12</td></tr>
+<tr><td>Random four</td><td>3/6</td><td>9/12</td></tr>
+<tr><td>CLIP + random recovery</td><td>6/6</td><td>12/12</td></tr>
+</tbody></table>
+<p><strong>Two off-center retries, zero fixes, one new false “yes”.</strong> In the Playroom example there was no ball. Restoring four tiles changed a correct “no” to “yes”. The six centered cases never retried. Hallucination reduction remains unproven.</p>
+</details>
+<footer>Local research demo · AI responses can be wrong. Heatmaps rank candidate regions. Pixel masking does not prune model tokens.</footer>
+</main>
+<dialog id="guide"><div class="row"><h2>Inside this experiment</h2><button id="close" aria-label="Close">✕</button></div>
+<p><b>Start with your own image.</b> Ask for a description, colors, an object or visible text. The answer above always comes from the full image, scaled to at most 1024 pixels on the long side. This laptop uses Qwen3-VL 2B through local Ollama. The earlier T4 pilot used LLaVA 1.5 7B.</p>
+<p><b>RQ1 and RQ2.</b> CLIP scores 16 overlapping crops against your question or a supported object concept. Each tile borrows half a tile of context. CLIP reads up to 77 tokens. The top 4–8 squares are candidate evidence. A stronger color is relative to this image. This is not an attention map or proof of presence.</p>
+<p><b>RQ3.</b> Ask “Is there a cup?” or “Is there a cat?” to try an independent check of the masked answer. OWL-ViT sees the whole picture. For other answers we also look for up to two positive object mentions per answer using a limited word list. These are candidates and the parser can misread context. No color, count or relation is assessed. The detector flags “no” at scores ≥ 0.05. A “yes” needs ≥ 0.15 and a box center in a visible square. An invalid reply is flagged too. We add the next four squares once, then recheck. Scores are uncalibrated and either model can be wrong.</p>
+<p><b>RQ4.</b> Compare the same question on the full and masked pictures. A difference alone cannot establish accuracy. Only the masked reply can trigger one retry. The full-view control stays separate. No training or token reduction occurs.</p>
+<details><summary>Which questions can be checked?</summary><p id="scope"></p></details>
+<p>Only the first frame is used. The app keeps inputs in memory and saves no upload history. Save trace downloads a JSON record with your question and answers but no photo.</p></dialog>
+</body></html>

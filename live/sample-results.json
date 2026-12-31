@@ -1,0 +1,330 @@
+{
+  "scope": "Six real local browser runs on three public fixtures. The first five use browser_test.py and the last uses local_check.py. No accuracy labels. Timings include loading or cache reuse.",
+  "generator": "qwen3-vl:2b",
+  "ollama_model_id": "0635d9d857d4",
+  "inference": "Ollama GPU and CPU CLIP + OWL-ViT",
+  "cases": [
+    {
+      "example": "coffee.png",
+      "question": "What drink is shown, and what is it served in?",
+      "full": "The drink shown is espresso, served in a small cup (with a white interior) placed on a matching red saucer.",
+      "selected": [
+        12,
+        1,
+        9,
+        13,
+        14,
+        0,
+        5
+      ],
+      "initial": "The drink shown is espresso, served in a cup (with a handle) on a matching saucer.",
+      "initial_checks": [
+        {
+          "word": "cup",
+          "claim": "yes",
+          "score": 0.3739154040813446,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "full_checks": [
+        {
+          "word": "cup",
+          "claim": "yes",
+          "score": 0.3739154040813446,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "retry": false,
+      "added": [],
+      "final": "The drink shown is espresso, served in a cup (with a handle) on a matching saucer.",
+      "final_checks": [
+        {
+          "word": "cup",
+          "claim": "yes",
+          "score": 0.3739154040813446,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "elapsed_seconds": 4.91
+    },
+    {
+      "example": "astronaut.png",
+      "question": "What is the person wearing?",
+      "full": "The person is wearing an orange astronaut suit with patches and a helmet.",
+      "selected": [
+        8,
+        9,
+        13,
+        12
+      ],
+      "initial": "The person is wearing an astronaut's space suit.",
+      "initial_checks": [
+        {
+          "word": "person",
+          "claim": "yes",
+          "score": 0.5152913331985474,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "full_checks": [
+        {
+          "word": "person",
+          "claim": "yes",
+          "score": 0.5152913331985474,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        },
+        {
+          "word": "helmet",
+          "claim": "yes",
+          "score": 0.5411534309387207,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "retry": false,
+      "added": [],
+      "final": "The person is wearing an astronaut's space suit.",
+      "final_checks": [
+        {
+          "word": "person",
+          "claim": "yes",
+          "score": 0.5152913331985474,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "elapsed_seconds": 5.87
+    },
+    {
+      "example": "coffee.png",
+      "question": "Is there a dog?",
+      "full": "no",
+      "selected": [
+        12,
+        8,
+        5,
+        15
+      ],
+      "initial": "no",
+      "initial_checks": [
+        {
+          "word": "dog",
+          "claim": "no",
+          "score": 0.004246999975293875,
+          "status": "Uncertain",
+          "reason": "Weak detection cannot prove absence. Below retry threshold",
+          "retry": false
+        }
+      ],
+      "full_checks": [
+        {
+          "word": "dog",
+          "claim": "no",
+          "score": 0.004246999975293875,
+          "status": "Uncertain",
+          "reason": "Weak detection cannot prove absence. Below retry threshold",
+          "retry": false
+        }
+      ],
+      "retry": false,
+      "added": [],
+      "final": "no",
+      "final_checks": [
+        {
+          "word": "dog",
+          "claim": "no",
+          "score": 0.004246999975293875,
+          "status": "Uncertain",
+          "reason": "Weak detection cannot prove absence. Below retry threshold",
+          "retry": false
+        }
+      ],
+      "elapsed_seconds": 3.08
+    },
+    {
+      "example": "astronaut.png",
+      "question": "Is there a person?",
+      "full": "yes",
+      "selected": [
+        5,
+        1,
+        2,
+        3
+      ],
+      "initial": "yes",
+      "initial_checks": [
+        {
+          "word": "person",
+          "claim": "yes",
+          "score": 0.5152913331985474,
+          "status": "Uncertain",
+          "reason": "Detection center outside visible tiles",
+          "retry": true
+        }
+      ],
+      "full_checks": [
+        {
+          "word": "person",
+          "claim": "yes",
+          "score": 0.5152913331985474,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "retry": true,
+      "added": [
+        13,
+        9,
+        6,
+        12
+      ],
+      "final": "yes",
+      "final_checks": [
+        {
+          "word": "person",
+          "claim": "yes",
+          "score": 0.5152913331985474,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "elapsed_seconds": 4.42
+    },
+    {
+      "example": "pilot-cat.png",
+      "question": "Is there a cat?",
+      "full": "yes",
+      "selected": [
+        6,
+        10,
+        5,
+        7,
+        9
+      ],
+      "initial": "yes",
+      "initial_checks": [
+        {
+          "word": "cat",
+          "claim": "yes",
+          "score": 0.6767668724060059,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "full_checks": [
+        {
+          "word": "cat",
+          "claim": "yes",
+          "score": 0.6767668724060059,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "retry": false,
+      "added": [],
+      "final": "yes",
+      "final_checks": [
+        {
+          "word": "cat",
+          "claim": "yes",
+          "score": 0.6767668724060059,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "elapsed_seconds": 3.96
+    },
+    {
+      "example": "coffee.png",
+      "question": "What is lying beside the cup, and what color is the saucer?",
+      "full": "A spoon is lying beside the cup, and the saucer is red.",
+      "selected": [
+        9,
+        10,
+        14,
+        8
+      ],
+      "initial": "A spoon is lying beside the cup, and the saucer is red.",
+      "initial_checks": [
+        {
+          "word": "spoon",
+          "claim": "yes",
+          "score": 0.4271105229854584,
+          "status": "Uncertain",
+          "reason": "Detection center outside visible tiles",
+          "retry": true
+        },
+        {
+          "word": "cup",
+          "claim": "yes",
+          "score": 0.3739154040813446,
+          "status": "Uncertain",
+          "reason": "Detection center outside visible tiles",
+          "retry": true
+        }
+      ],
+      "full_checks": [
+        {
+          "word": "spoon",
+          "claim": "yes",
+          "score": 0.4271105229854584,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        },
+        {
+          "word": "cup",
+          "claim": "yes",
+          "score": 0.3739154040813446,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "retry": true,
+      "added": [
+        7,
+        5,
+        13,
+        3
+      ],
+      "final": "A spoon is lying beside the cup, and the saucer is red.",
+      "final_checks": [
+        {
+          "word": "spoon",
+          "claim": "yes",
+          "score": 0.4271105229854584,
+          "status": "Uncertain",
+          "reason": "Detection center outside visible tiles",
+          "retry": true
+        },
+        {
+          "word": "cup",
+          "claim": "yes",
+          "score": 0.3739154040813446,
+          "status": "Supported",
+          "reason": "Detection center in view",
+          "retry": false
+        }
+      ],
+      "elapsed_seconds": 14.31
+    }
+  ]
+}
