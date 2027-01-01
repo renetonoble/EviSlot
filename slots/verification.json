@@ -1,0 +1,564 @@
+{
+  "scope": "CPU mechanics only, tiny random LLaVA with synthetic IDs. No trained performance, calibration or speedup claim. Single timings exclude setup, no warmup. Profile replay counts supported operators only.",
+  "python": "3.12.16",
+  "transformers": "4.57.6",
+  "layout_7b": {
+    "status": "real processor, fake tensor shapes only, no pretrained weights",
+    "image_ids": 576,
+    "prompt_ids": 593,
+    "pixels": [
+      1,
+      3,
+      336,
+      336
+    ],
+    "bank": [
+      576,
+      4096
+    ],
+    "hidden": [
+      1,
+      172,
+      4096
+    ],
+    "last_attention": [
+      1,
+      32,
+      172,
+      172
+    ]
+  },
+  "settings": {
+    "optimized": [],
+    "model": "tiny",
+    "seed": 17,
+    "revision": "b234b804b114d9e37bb655e11cbbb5f5e971b7a9",
+    "nf4": false,
+    "backbone": "random tiny LLaVA, synthetic token IDs",
+    "new_parameters": 25188,
+    "slots_status": "untrained",
+    "verifier_status": "untrained and uncalibrated",
+    "classes": [
+      "SUPPORTED",
+      "ACQUIRABLE",
+      "UNSUPPORTED"
+    ],
+    "budget": {
+      "low": 64,
+      "high": 288,
+      "fixed": 150,
+      "generic_weight": 0.25
+    },
+    "device": "cpu",
+    "torch": "2.9.1+cpu",
+    "parser": "rules"
+  },
+  "fixed": {
+    "question": "Is there a cat?",
+    "claims": "all",
+    "budget": {
+      "low": 64,
+      "high": 288,
+      "fixed": 150,
+      "generic_weight": 0.25
+    },
+    "optimized": [],
+    "full": {
+      "counts": {
+        "bank": 576,
+        "patches": 576,
+        "initial_slots": 0,
+        "initial_visual": 576,
+        "text": 10,
+        "prefill": 586,
+        "refresh_steps": 0,
+        "refresh_tokens": 0,
+        "final_visual": 576,
+        "generated": 4,
+        "final_cache": 590,
+        "vision_calls": 1
+      },
+      "policy": "observe",
+      "decoder_calls": 5,
+      "calls": [
+        {
+          "phase": "prefill",
+          "layer0_rows": 586,
+          "cached_rows": 0
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 586
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 587
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 588
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 589
+        }
+      ],
+      "layer0_rows_total": 590,
+      "ms": {
+        "vision_and_input": 30.349761000024955,
+        "reader_pack": 0.41706499996507773,
+        "prefill": 27.33755300005214,
+        "decode_and_checks": 11.277628000016193,
+        "total": 69.38200700005837
+      },
+      "estimated_dense_decoder_flops": 264023040,
+      "profile_operator_flops": {
+        "aten::conv2d": 1769472,
+        "aten::add": 3238870,
+        "aten::addmm": 25985024,
+        "aten::bmm": 262263264,
+        "aten::mul": 6164024,
+        "aten::mm": 95539200
+      },
+      "actions": {}
+    },
+    "selection": {
+      "counts": {
+        "bank": 576,
+        "patches": 150,
+        "initial_slots": 0,
+        "initial_visual": 150,
+        "text": 10,
+        "prefill": 160,
+        "refresh_steps": 0,
+        "refresh_tokens": 0,
+        "final_visual": 150,
+        "generated": 4,
+        "final_cache": 164,
+        "vision_calls": 1
+      },
+      "policy": "observe",
+      "decoder_calls": 5,
+      "calls": [
+        {
+          "phase": "prefill",
+          "layer0_rows": 160,
+          "cached_rows": 0
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 160
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 161
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 162
+        },
+        {
+          "phase": "decode",
+          "layer0_rows": 1,
+          "cached_rows": 163
+        }
+      ],
+      "layer0_rows_total": 164,
+      "ms": {
+        "vision_and_input": 26.536436000014874,
+        "reader_pack": 1.2231010000505194,
+        "prefill": 3.1846320000568085,
+        "decode_and_checks": 9.061508999820944,
+        "total": 40.005677999943146
+      },
+      "estimated_dense_decoder_flops": 37622784,
+      "profile_operator_flops": {
+        "aten::conv2d": 1769472,
+        "aten::add": 408680,
+        "aten::addmm": 30728448,
+        "aten::bmm": 98672448,
+        "aten::mul": 3188897,
+        "aten::mm": 26984768
+      },
+      "actions": {}
+    },
+    "slots": {
+      "counts": {
+        "bank": 576,
+        "patches": 150,
+        "initial_slots": 5,
+        "initial_visual": 155,
+        "text": 10,
+        "prefill": 165,
+        "refresh_steps": 0,
+        "refresh_tokens": 0,
+        "final_visual": 155,
+        "generated": 4,
+        "final_cache": 169,
+        "vision_calls": 1
+      },
+      "policy": "observe",
+      "decoder_calls": 9,
+      "calls": [
+        {
+          "phase": "prefill",
+          "layer0_rows": 165,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 165
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 165,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 166
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 166,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 167
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 167,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 168
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 168,
+          "cached_rows": 0
+        }
+      ],
+      "layer0_rows_total": 835,
+      "ms": {
+        "vision_and_input": 27.101610000045184,
+        "reader_pack": 0.9915059999912046,
+        "prefill": 3.825787999858221,
+        "decode_and_checks": 41.93468600010419,
+        "total": 73.8535899999988
+      },
+      "estimated_dense_decoder_flops": 194185728,
+      "profile_operator_flops": {
+        "aten::conv2d": 1769472,
+        "aten::add": 1741787,
+        "aten::addmm": 40187648,
+        "aten::bmm": 156303152,
+        "aten::mul": 4756121,
+        "aten::mm": 135635816
+      },
+      "actions": {
+        "observe": 4
+      }
+    }
+  },
+  "auto": {
+    "question": "Is there a cat?",
+    "claims": "all",
+    "budget": {
+      "low": 64,
+      "high": 288,
+      "fixed": null,
+      "generic_weight": 0.25
+    },
+    "optimized": [],
+    "slots": {
+      "counts": {
+        "bank": 576,
+        "patches": 185,
+        "initial_slots": 5,
+        "initial_visual": 190,
+        "text": 10,
+        "prefill": 200,
+        "refresh_steps": 0,
+        "refresh_tokens": 0,
+        "final_visual": 190,
+        "generated": 4,
+        "final_cache": 204,
+        "vision_calls": 1
+      },
+      "policy": "observe",
+      "decoder_calls": 9,
+      "calls": [
+        {
+          "phase": "prefill",
+          "layer0_rows": 200,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 200
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 200,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 201
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 201,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 202
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 202,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 203
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 203,
+          "cached_rows": 0
+        }
+      ],
+      "layer0_rows_total": 1010,
+      "ms": {
+        "vision_and_input": 32.38064399988616,
+        "reader_pack": 1.370528000052218,
+        "prefill": 9.506442999963838,
+        "decode_and_checks": 46.64982000008422,
+        "total": 89.90743499998644
+      },
+      "estimated_dense_decoder_flops": 252981248,
+      "actions": {
+        "observe": 4
+      }
+    }
+  },
+  "pair": {
+    "question": "Where is the cat relative to the ball?",
+    "claims": "all",
+    "budget": {
+      "low": 64,
+      "high": 288,
+      "fixed": null,
+      "generic_weight": 0.25
+    },
+    "optimized": [],
+    "slots": {
+      "counts": {
+        "bank": 576,
+        "patches": 194,
+        "initial_slots": 6,
+        "initial_visual": 200,
+        "text": 14,
+        "prefill": 214,
+        "refresh_steps": 0,
+        "refresh_tokens": 0,
+        "final_visual": 200,
+        "generated": 4,
+        "final_cache": 218,
+        "vision_calls": 1
+      },
+      "policy": "observe",
+      "decoder_calls": 9,
+      "calls": [
+        {
+          "phase": "prefill",
+          "layer0_rows": 214,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 214
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 214,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 215
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 215,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 216
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 216,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 217
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 217,
+          "cached_rows": 0
+        }
+      ],
+      "layer0_rows_total": 1080,
+      "ms": {
+        "vision_and_input": 48.34850099996402,
+        "reader_pack": 1.3292500000261498,
+        "prefill": 5.566911999949298,
+        "decode_and_checks": 47.486919999983,
+        "total": 102.73158299992247
+      },
+      "estimated_dense_decoder_flops": 278255616,
+      "actions": {
+        "observe": 4
+      }
+    }
+  },
+  "restored": {
+    "question": "Is there a cat?",
+    "claims": "all",
+    "budget": {
+      "low": 64,
+      "high": 288,
+      "fixed": null,
+      "generic_weight": 0.25
+    },
+    "optimized": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "slots": {
+      "counts": {
+        "bank": 576,
+        "patches": 181,
+        "initial_slots": 5,
+        "initial_visual": 186,
+        "text": 10,
+        "prefill": 196,
+        "refresh_steps": 0,
+        "refresh_tokens": 0,
+        "final_visual": 186,
+        "generated": 4,
+        "final_cache": 200,
+        "vision_calls": 1
+      },
+      "policy": "experimental",
+      "decoder_calls": 9,
+      "calls": [
+        {
+          "phase": "prefill",
+          "layer0_rows": 196,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 196
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 196,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 197
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 197,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 198
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 198,
+          "cached_rows": 0
+        },
+        {
+          "phase": "claim_probe",
+          "layer0_rows": 1,
+          "cached_rows": 199
+        },
+        {
+          "phase": "lesion_replay",
+          "layer0_rows": 199,
+          "cached_rows": 0
+        }
+      ],
+      "layer0_rows_total": 990,
+      "ms": {
+        "vision_and_input": 46.733635999999024,
+        "reader_pack": 2.0265620000827766,
+        "prefill": 5.6556079998699715,
+        "decode_and_checks": 46.90800500020487,
+        "total": 101.32381100015664
+      },
+      "estimated_dense_decoder_flops": 245944320,
+      "actions": {
+        "contrast": 4
+      }
+    }
+  },
+  "synthetic_training": {
+    "optimizer_steps": 24,
+    "per_stage": {
+      "T1": 6,
+      "T2": 6,
+      "T3": 6,
+      "T4": 6
+    },
+    "terms": {
+      "align": 18,
+      "suf": 12,
+      "budget": 12,
+      "ver": 12,
+      "acq": 2,
+      "nec": 2
+    }
+  }
+}

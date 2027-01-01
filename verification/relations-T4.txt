@@ -1,0 +1,56 @@
+EVISLOT COMPLETE llava-hf/llava-1.5-7b-hf Tesla T4 2.14.1+cu130 4.57.6 48
+vision / 3 reads + 5 checks ms 52.53616400000283 9.863718499957486
+peak bytes 5137443328
+Ordered by manifest, then horse, bicycle, riding. Y=yes N=no -=abstain
+full YNYNYYYNYNYYYNYNYYYNYYNYYNYNYYNYNYNNNYYNYNYNYNYN 740.6896 [576]
+no_image NYNNYYNYNNYYNYNNYYNYNNYNNYNNYYNYYNYNNYYNYYNYNNYY 196.6976 [0]
+slots_U NNYNYYYNYNYYNNNNNYYNYYNNYNYNYYNNNYNYNYYNNYYNYNYN 319.7612 [155, 156]
+slots_A YNYNYYYNYNYYYNNNYYYNYYNYYNNNYYNYYYNNNYYNYYYNYNYY 319.1672 [155, 156]
+selection_A YNYNYYYNYNYYYNYNYYYNYYNYYNYNYYNYYYNNNYYNYYYNYNYY 317.7249 [150]
+slots_B YNYNYYYNYNYYYNNNYYYNYYNYYNYNYYNYYYNNNYYNYYYNYNYY 320.1943 [155, 156]
+selection_B YNYNYYYNYNYYYNNNYYYNYYNYYNYNYYNYYYNNNYYNYYYNYNYY 319.7553 [150]
+UU ------------------------------------------------
+AA -N-N--YNYN-N-NNN---N--N--N-N--N-N-NNN-NN-N-N-N-N
+AB -NNNY-YN-NYN-NNNY-YNN-NN-NNNY-NYN-NNN-NNYNYNNNYN
+BA -N-N--YNYN-N-NNN---N--N--N-N--N-N-NNN-NN-N-N-N-N
+BB YNNNY-YN-NYN-NNNY-YNN-NN-NNNY-NYN-NNN-NNYNYNNNYN
+riding correct false_yes abstain wrong_no pairs fixed regressed lost_to_abstain
+always_yes 8 8 0 0 0 _ _ _
+noun_oracle 8 8 0 0 0 _ _ _
+slots_U 10 5 0 1 3 _ _ _
+slots_A 11 5 0 0 3 _ _ _
+selection_A 9 7 0 0 1 _ _ _
+slots_B 10 6 0 0 2 _ _ _
+selection_B 10 6 0 0 2 _ _ _
+full 12 4 0 0 4 _ _ _
+no_image 8 4 0 4 0 _ _ _
+verdict_UU 0 0 16 0 0 0 10 10
+filter_UU 3 0 12 1 0 0 7 7
+verdict_AA 7 0 8 1 0 4 8 7
+filter_AA 4 0 12 0 0 0 7 7
+verdict_AB 8 0 4 4 0 5 8 4
+filter_AB 3 0 13 0 0 0 8 8
+verdict_BA 7 0 8 1 0 4 7 6
+filter_BA 3 0 13 0 0 0 7 7
+verdict_BB 8 0 4 4 0 6 8 4
+filter_BB 2 0 14 0 0 0 8 8
+object correct false_yes abstain wrong_no pairs fixed regressed lost_to_abstain
+always_yes 16 16 0 0 _ _ _ _
+full 32 0 0 0 _ _ _ _
+no_image 16 8 0 8 _ _ _ _
+slots_U 27 0 0 5 _ _ _ _
+slots_A 32 0 0 0 _ _ _ _
+selection_A 32 0 0 0 _ _ _ _
+slots_B 32 0 0 0 _ _ _ _
+selection_B 32 0 0 0 _ _ _ _
+verdict_UU 0 0 32 0 _ 0 27 27
+filter_UU 16 0 11 5 _ 0 11 11
+verdict_AA 17 0 15 0 _ 0 15 15
+filter_AA 17 0 15 0 _ 0 15 15
+verdict_AB 26 0 6 0 _ 0 6 6
+filter_AB 26 0 6 0 _ 0 6 6
+verdict_BA 17 0 15 0 _ 0 15 15
+filter_BA 17 0 15 0 _ 0 15 15
+verdict_BB 27 0 5 0 _ 0 5 5
+filter_BB 27 0 5 0 _ 0 5 5
+Compact archive 47042 06c9ca9d8c847ced3be15b7c55f34fdc519243cfdfe27152081cfa78f3b26be2

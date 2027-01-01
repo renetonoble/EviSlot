@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "05dd411f3034ab49",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.26440176,
+          0.41501105,
+          0.64844906,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.47415066,
+          0.25165564,
+          0.6041359,
+          0.6754967
+        ],
+        [
+          0.47267357,
+          0.24724062,
+          0.605613,
+          0.7924945
+        ],
+        [
+          0.48153618,
+          0.41280353,
+          0.75036925,
+          1.0
+        ]
+      ]
+    },
+    "author": "Philms",
+    "source": "https://www.flickr.com/photos/philms/3849155544",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Adyson Pony Party 33",
+    "sha256": "729b03a19e513140d1d3dc6a651c64d3a65ba12ada4e11539bd3349bb18a97c6",
+    "split": "test",
+    "riding": false,
+    "size": [
+      1024,
+      685
+    ]
+  },
+  {
+    "id": "115bec3d6d7f09f2",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.23125,
+          0.34791666,
+          0.765625,
+          0.8354167
+        ]
+      ],
+      "person": [
+        [
+          0.4375,
+          0.15416667,
+          0.653125,
+          0.8208333
+        ],
+        [
+          0.440625,
+          0.15,
+          0.6515625,
+          0.8229167
+        ]
+      ]
+    },
+    "author": "Carl Lender",
+    "source": "https://www.flickr.com/photos/clender/3685504815",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Raquel Rubin",
+    "sha256": "d085d6fd6f2d16a57950f143561abc9bde16fcb9d3e236d20a1863e242a80446",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "14f8f7fe6121ce8c",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.3453125,
+          0.15833333,
+          0.7203125,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.7015625,
+          0.3375,
+          0.7765625,
+          0.77916664
+        ]
+      ]
+    },
+    "author": "Gorod - SKY",
+    "source": "https://www.flickr.com/photos/gorod-sky/2668982978",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "ლაგოდეხის ნაკრძალი",
+    "sha256": "33dfefe54491b6a5ce116ed24801e9806048cd08553a99458eee3b4e264f5a9c",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "152ea862ba79b4ca",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.47640118,
+          0.29646018,
+          0.92330384,
+          0.90929204
+        ]
+      ],
+      "person": [
+        [
+          0.48082596,
+          0.046460178,
+          0.8038348,
+          0.70132744
+        ]
+      ]
+    },
+    "author": "geo dee",
+    "source": "https://www.flickr.com/photos/hotmayo/5877730305",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Unknown (to me) rider.",
+    "sha256": "627000a788432d1157c1634c66b0728fc666532ed960ce61b7d7bd94aaccdaa7",
+    "split": "test",
+    "riding": true,
+    "size": [
+      1024,
+      683
+    ]
+  },
+  {
+    "id": "1599c65b23b6f4b4",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.34711966,
+          0.3289183,
+          0.80649924,
+          0.78366446
+        ]
+      ],
+      "person": [
+        [
+          0.46381092,
+          0.205298,
+          0.58788776,
+          0.6379691
+        ]
+      ]
+    },
+    "author": "Damian Gadal",
+    "source": "https://www.flickr.com/photos/23024164@N06/5965750454/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "On Z Green",
+    "sha256": "693ed5b713416fe44a93919e2986b2f62a3e8c176db79464438d8c09fed57d7e",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      685
+    ]
+  },
+  {
+    "id": "1ecab1a4be9ea551",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.19940916,
+          0.17660044,
+          0.7060561,
+          0.90066224
+        ]
+      ],
+      "person": [
+        [
+          0.44017726,
+          0.08609272,
+          0.5805022,
+          0.589404
+        ]
+      ]
+    },
+    "author": "Burnedhorse",
+    "source": "https://www.flickr.com/photos/burnedhorse/6395119993/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "White horse cantering.",
+    "sha256": "09fcfe5ec758a466f4e03ea3e98fa14eacb15df4e3beea23fef14b1fd30cd47d",
+    "split": "test",
+    "riding": true,
+    "size": [
+      1024,
+      685
+    ]
+  },
+  {
+    "id": "1ff71d48170ab844",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.06442167,
+          0.4298441,
+          0.5446559,
+          0.8285078
+        ]
+      ],
+      "person": [
+        [
+          0.3235725,
+          0.25612473,
+          0.41288432,
+          0.64810693
+        ]
+      ]
+    },
+    "author": "RyC - Behind The Lens",
+    "source": "https://www.flickr.com/photos/ryc-behindthelens/15659296290",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Untitled",
+    "sha256": "dd2d8780a8f2e1b5146d23e5a695ef680caf297326b41e977fda0530fa3d1c36",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      673
+    ]
+  },
+  {
+    "id": "24a24aaed024974b",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.0859375,
+          0.15833333,
+          0.8828125,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.0796875,
+          0.06458333,
+          0.61875,
+          0.77916664
+        ]
+      ]
+    },
+    "author": "Gerry Lauzon",
+    "source": "https://www.flickr.com/photos/bikeman04/292591971",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "CCM Galaxie custom bike restoration",
+    "sha256": "96945fb7ab7bf4a4a9562c04d94da78c882a383ad47774b1887a141075ca8c06",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "24a921303b6a05ef",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.20444444,
+          0.68249255,
+          0.5466667,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.30888888,
+          0.34421366,
+          0.60888886,
+          0.99703264
+        ],
+        [
+          0.42444444,
+          0.5964392,
+          0.5311111,
+          0.99703264
+        ],
+        [
+          0.8888889,
+          0.14836796,
+          0.99777776,
+          0.7833828
+        ]
+      ]
+    },
+    "author": "Euskaltrial Txirrindulari Kluba",
+    "source": "https://www.flickr.com/photos/euskaltrial/2272451440/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Oiartzun 2007 Euskadiko Txapelketa (30)",
+    "sha256": "61cef4e76ff8622093a7b3f7f492870a6126705dfe8b8618ceb741af52545dc2",
+    "split": "test",
+    "riding": true,
+    "size": [
+      1024,
+      767
+    ]
+  },
+  {
+    "id": "2532eb1a51481a7b",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.090322584,
+          0.47272727,
+          0.89032257,
+          0.97727275
+        ]
+      ],
+      "person": [
+        [
+          0.2516129,
+          0.14242424,
+          0.6752688,
+          0.8424242
+        ]
+      ]
+    },
+    "author": "Magnus D",
+    "source": "https://www.flickr.com/photos/magnus_d/4507712831",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Cykeln och jag",
+    "sha256": "e0d73b2f2ca0c0b8b2ab0f0a7a19edf553a12aee557ca73a0d95ac4fb3b26fe6",
+    "split": "train",
+    "riding": false,
+    "size": [
+      721,
+      1024
+    ]
+  },
+  {
+    "id": "29e6f784388bb2e9",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.31117022,
+          0.4852941,
+          0.6090425,
+          0.9264706
+        ]
+      ],
+      "person": [
+        [
+          0.43351063,
+          0.3259804,
+          0.50797874,
+          0.7132353
+        ]
+      ]
+    },
+    "author": "jenniferdukedodd",
+    "source": "https://www.flickr.com/photos/jen-d/15033796313",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Amigo & me, 10/2014",
+    "sha256": "f0a631189f41a73043919f63a4499731cbe24502475eab865a2b15b4ed991439",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      556
+    ]
+  },
+  {
+    "id": "34ec1592f40cdfaa",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.5296875,
+          0.0,
+          0.9984375,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.2921875,
+          0.0,
+          0.6046875,
+          0.88100207
+        ]
+      ]
+    },
+    "author": "Jyri Engestrom",
+    "source": "https://www.flickr.com/photos/jyri/2837704979",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Final adjustments",
+    "sha256": "4feffa7146149ff328c8ea2d49892acf1d17898fca4adec00fe36261536da413",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      767
+    ]
+  },
+  {
+    "id": "3f753237756c42a9",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.066273935,
+          0.12195122,
+          0.9396171,
+          0.9179601
+        ]
+      ],
+      "person": [
+        [
+          0.0,
+          0.0,
+          0.9985272,
+          0.070953436
+        ],
+        [
+          0.61119294,
+          0.09312639,
+          0.8114875,
+          0.8447894
+        ]
+      ]
+    },
+    "author": "kanegen",
+    "source": "https://www.flickr.com/photos/kanegen/2685501934",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Kanoyazakura",
+    "sha256": "a98e1e94fa7ba11283276d10a03b99f5c6f37121bd6c8b435b1546d2b0303461",
+    "split": "test",
+    "riding": false,
+    "size": [
+      1024,
+      681
+    ]
+  },
+  {
+    "id": "4420025f6d6ab706",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.23053892,
+          0.56427014,
+          0.38473055,
+          0.7755991
+        ]
+      ],
+      "person": [
+        [
+          0.3008982,
+          0.49673203,
+          0.46856287,
+          0.89542484
+        ],
+        [
+          0.54341316,
+          0.4509804,
+          0.6242515,
+          0.92156863
+        ]
+      ]
+    },
+    "author": "gill_penney",
+    "source": "https://www.flickr.com/photos/gillpenney/3971677104",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Downtown Tianjin 30 Sept 2009 276",
+    "sha256": "7176761473f4617ef7927eb95e12625ad3147200ed1fc436243e4244d7456dfe",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      705
+    ]
+  },
+  {
+    "id": "4434db44b6d3a4a2",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.42477876,
+          0.0,
+          1.0,
+          0.85103244
+        ]
+      ],
+      "person": [
+        [
+          0.40265486,
+          0.2861357,
+          0.82300884,
+          0.70501477
+        ]
+      ]
+    },
+    "author": "bowdenartist",
+    "source": "https://www.flickr.com/photos/bowdenartist/16186365068",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Equity",
+    "sha256": "eef35228308b0b672f068722c14a6095148acfa4f7e4578b375f3394787c6fe6",
+    "split": "train",
+    "riding": false,
+    "size": [
+      683,
+      1024
+    ]
+  },
+  {
+    "id": "446d0255587e7fce",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.14791666,
+          0.1484375,
+          0.74791664,
+          0.7296875
+        ]
+      ],
+      "person": [
+        [
+          0.7291667,
+          0.278125,
+          0.9895833,
+          0.7234375
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.16875
+        ]
+      ]
+    },
+    "author": "~Pawsitive~Candie_N",
+    "source": "https://www.flickr.com/photos/scjn/2898983417",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "prancing",
+    "sha256": "70bb400df2fa2259f7c701ada81bcbeb503f1c557ce8e59d10608f4c020f3f87",
+    "split": "train",
+    "riding": false,
+    "size": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "56136a5dd78b5454",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.32496306,
+          0.6666667,
+          0.7784343,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.32348597,
+          0.14348786,
+          0.7193501,
+          1.0
+        ]
+      ]
+    },
+    "author": "Clara S.",
+    "source": "https://www.flickr.com/photos/pictureclara/7197037542",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Sterling Classic Bike Race",
+    "sha256": "fd6773dd7ec3beb798e77c2cc105c51365211bcaa7d0040f71cf82f7d2e25f5d",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      685
+    ]
+  },
+  {
+    "id": "57d70a6428f1d307",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.08137715,
+          0.3,
+          0.799687,
+          0.92083335
+        ]
+      ],
+      "person": [
+        [
+          0.25508606,
+          0.1875,
+          0.7777778,
+          0.87291664
+        ]
+      ]
+    },
+    "author": "gruetter",
+    "source": "https://www.flickr.com/photos/gruetter/5021329626",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Finish - to be repeated",
+    "sha256": "31892c2e5d74a0b54d728e0703dccb51e01aaa0c12a69757f604f08abe22a758",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "6b03453a0561b8bf",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.13343328,
+          0.2832244,
+          0.5712144,
+          0.83878
+        ]
+      ],
+      "person": [
+        [
+          0.23088455,
+          0.078431375,
+          0.56971514,
+          0.7668845
+        ]
+      ]
+    },
+    "author": "Suneil Basu",
+    "source": "https://www.flickr.com/photos/ibasu/4885906543/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "DSC_0084",
+    "sha256": "641fc7568bfdeb7d7b4961e471c5a639321868c0229e8e12d34e9bfd4c120022",
+    "split": "test",
+    "riding": true,
+    "size": [
+      1024,
+      705
+    ]
+  },
+  {
+    "id": "73921e2a5ad56feb",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.08529412,
+          0.27716187,
+          0.8,
+          0.8802661
+        ]
+      ],
+      "person": [
+        [
+          0.46764705,
+          0.17738359,
+          0.65588236,
+          0.50332594
+        ]
+      ]
+    },
+    "author": "Pearly85",
+    "source": "https://www.flickr.com/photos/pircsi/14798109015",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Untitled",
+    "sha256": "7ee950b509ea848e029619a4afc08968e811c3532be17096838b79f885027110",
+    "split": "test",
+    "riding": true,
+    "size": [
+      1024,
+      680
+    ]
+  },
+  {
+    "id": "877aa35f42d9804b",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.18043844,
+          0.30947775,
+          0.767285,
+          0.9303675
+        ]
+      ],
+      "person": [
+        [
+          0.4030354,
+          0.079303674,
+          0.58853287,
+          0.61508703
+        ]
+      ]
+    },
+    "author": "Kelley Denz",
+    "source": "https://www.flickr.com/photos/kelleydenz/4529545564",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Horse Clinic (12)",
+    "sha256": "45b9525e70064327febbe6006fdceb1e5849d3bdd63c6233948df4e61e02e8a5",
+    "split": "test",
+    "riding": true,
+    "size": [
+      1024,
+      893
+    ]
+  },
+  {
+    "id": "966932589f391d30",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.25036818,
+          0.0,
+          0.8129602,
+          0.98447895
+        ]
+      ],
+      "person": [
+        [
+          0.04270987,
+          0.19733925,
+          0.24300441,
+          0.70509976
+        ],
+        [
+          0.04270987,
+          0.19733925,
+          0.24153167,
+          0.58093125
+        ],
+        [
+          0.23416789,
+          0.19512194,
+          0.35051546,
+          0.49889135
+        ]
+      ]
+    },
+    "author": "francis mckee",
+    "source": "https://www.flickr.com/photos/37825904@N06/4688447845",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "appleby horse fair, 5th june",
+    "sha256": "29186045cfdea66238de40d8fa48d6c71f6d89bc5cb6b92d9d93a4ce3b75da0f",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      681
+    ]
+  },
+  {
+    "id": "9e9042fbbdc7b831",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.0,
+          0.014134276,
+          0.9926063,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.39556378,
+          0.13074204,
+          0.9981516,
+          0.99646646
+        ]
+      ]
+    },
+    "author": "David Ohmer",
+    "source": "https://www.flickr.com/photos/the-o/2144599337",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Lexington Kentucky - Keeneland Race Track &quot;Paddock&quot;",
+    "sha256": "89ecf67e7ea5e047b80b8369ed9b1471039dfb5ad2012bd29089455f045e2b60",
+    "split": "test",
+    "riding": false,
+    "size": [
+      979,
+      1024
+    ]
+  },
+  {
+    "id": "9f234cda6492ec6e",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.43441227,
+          0.25287357,
+          0.83816016,
+          0.9578544
+        ]
+      ],
+      "person": [
+        [
+          0.4616695,
+          0.06130268,
+          0.77853495,
+          0.63793105
+        ]
+      ]
+    },
+    "author": "sabin paul croce",
+    "source": "https://www.flickr.com/photos/psc49/8800179476",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Ecole municipale d'équitation",
+    "sha256": "eadb0f928bf60a65747aee89e8b3f90312d586eb482324d18052844f6e2491dd",
+    "split": "train",
+    "riding": true,
+    "size": [
+      863,
+      768
+    ]
+  },
+  {
+    "id": "a0b8948a5a669d86",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.20353982,
+          0.36504424,
+          0.7300885,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.29056048,
+          0.07964602,
+          0.7536873,
+          0.8561947
+        ]
+      ]
+    },
+    "author": "Oleg.",
+    "source": "https://www.flickr.com/photos/olegshpyrko/7331888762",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "descending south grade (Palomar)",
+    "sha256": "42ddd820c065705aa44c2f1bd8402ad5c893c24d2916cef0160e85cd27e3f9d3",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      683
+    ]
+  },
+  {
+    "id": "a284f227c612b0c8",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.34474885,
+          0.26752505,
+          0.7808219,
+          0.58941346
+        ]
+      ],
+      "person": [
+        [
+          0.47945204,
+          0.14306152,
+          0.84474885,
+          0.49642345
+        ]
+      ]
+    },
+    "author": "Camilo Gonzalez",
+    "source": "https://www.flickr.com/photos/cgv_2011/6976267218/in/pool-culleredo",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Descenso Xalo014",
+    "sha256": "c4ea1d8b70e0a567433a0a8c320dcc34a2c0e478d7f3e489eef8e1e6cd783f2d",
+    "split": "test",
+    "riding": true,
+    "size": [
+      642,
+      1024
+    ]
+  },
+  {
+    "id": "a2e9e0465112b0e2",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.171875,
+          0.06666667,
+          0.8015625,
+          0.88125
+        ]
+      ],
+      "person": [
+        [
+          0.56875,
+          0.175,
+          0.8859375,
+          0.87708336
+        ]
+      ]
+    },
+    "author": "Déménagement Myette",
+    "source": "https://www.flickr.com/photos/transport_myette/4058341857",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "BQAM fait l'entretien d'un vélo",
+    "sha256": "1dd0f6eaf79891e077c2f7205e93ca0552cdfa3a65384fa62a06b0d69079ae78",
+    "split": "test",
+    "riding": false,
+    "size": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "a7fff35b5cbb0fb0",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.14867257,
+          0.5082873,
+          0.679646,
+          0.9134438
+        ]
+      ],
+      "person": [
+        [
+          0.063716814,
+          0.20626152,
+          0.3663717,
+          0.93186
+        ],
+        [
+          0.5132743,
+          0.18968692,
+          0.8070797,
+          0.9815838
+        ]
+      ]
+    },
+    "author": "Steve Jurvetson",
+    "source": "https://www.flickr.com/photos/jurvetson/9118835011",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Biking at Skeggs today",
+    "sha256": "6ff10a24da4f9847988f93865644e6ab5858cd9faac06c9bc53943b39199aae5",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      984
+    ]
+  },
+  {
+    "id": "a95332648030237c",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.11026616,
+          0.2212693,
+          0.9961977,
+          0.95883363
+        ]
+      ],
+      "person": [
+        [
+          0.61026615,
+          0.3927959,
+          0.8041825,
+          0.9296741
+        ],
+        [
+          0.6939163,
+          0.31903946,
+          1.0,
+          0.94682676
+        ]
+      ]
+    },
+    "author": "lj1980s",
+    "source": "https://www.flickr.com/photos/lj1980s/2511680157",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "steaming horse",
+    "sha256": "7a986457bac96ecf1accf895a480a08fd4bac87ff30b723d691e6ca5b0a042a8",
+    "split": "test",
+    "riding": false,
+    "size": [
+      923,
+      1024
+    ]
+  },
+  {
+    "id": "ba7c88383d474ffd",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.42562592,
+          0.40044248,
+          0.88512516,
+          0.8207965
+        ]
+      ],
+      "person": [
+        [
+          0.21944036,
+          0.10619469,
+          0.45508102,
+          0.55309737
+        ],
+        [
+          0.5066274,
+          0.121681415,
+          0.8173785,
+          0.7743363
+        ]
+      ]
+    },
+    "author": "nikontino",
+    "source": "https://www.flickr.com/photos/nikontino/6128500094",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "ALG_6913 (Large)",
+    "sha256": "8be7a118dbcf5a2063377e590fcba722669a93df8f95ce369e30e4f7eba8e263",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      682
+    ]
+  },
+  {
+    "id": "baa7002f05951f28",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.013392857,
+          0.23245615,
+          0.89285713,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.38541666,
+          0.030701755,
+          0.65029764,
+          0.86403507
+        ],
+        [
+          0.8541667,
+          0.23245615,
+          1.0,
+          0.64254385
+        ],
+        [
+          0.3794643,
+          0.030701755,
+          0.5818452,
+          0.8552632
+        ]
+      ]
+    },
+    "author": "David",
+    "source": "https://www.flickr.com/photos/bootbearwdc/7130179837",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "_MG_9684",
+    "sha256": "f9919d98c056e355278a7577d37208d42537372cb10c45cabcc97e573f7c3210",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      695
+    ]
+  },
+  {
+    "id": "bb8469e035e673cf",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.15333334,
+          0.21,
+          0.7,
+          0.825
+        ]
+      ],
+      "person": [
+        [
+          0.39666668,
+          0.0825,
+          0.56333333,
+          0.515
+        ]
+      ]
+    },
+    "author": "Thowra_uk",
+    "source": "https://www.flickr.com/photos/thowra/515290903",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Iggy Jumping",
+    "sha256": "e8fbae23f336f56c5118802a8a7956268e8f42247ef2b8b3e41ba059497afff8",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      683
+    ]
+  },
+  {
+    "id": "c22e29581c0e797e",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.4874816,
+          0.46902654,
+          0.9057437,
+          0.8495575
+        ]
+      ],
+      "person": [
+        [
+          0.5301915,
+          0.24336283,
+          0.7496318,
+          0.80088496
+        ]
+      ]
+    },
+    "author": "Gi-I",
+    "source": "https://www.flickr.com/photos/gi-i/5799503225",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Following direction - Trial and error",
+    "sha256": "7170d69a4b4a63e18c19ac2b7dc1d981d037a21eb3d15574b7ed8f6ecbbf14e1",
+    "split": "train",
+    "riding": true,
+    "size": [
+      1024,
+      682
+    ]
+  },
+  {
+    "id": "c38c1eaa1ac511d5",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.49763033,
+          0.17319588,
+          0.88467616,
+          0.76082474
+        ]
+      ],
+      "person": [
+        [
+          0.15323855,
+          0.23505154,
+          0.3443918,
+          0.9195876
+        ]
+      ]
+    },
+    "author": "Deb Nystrom",
+    "source": "https://www.flickr.com/photos/stella12/16211387364",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Spring is here!  Lynn with Trooper at Cavallo, Dylan",
+    "sha256": "65ea9a04155586d6681f0f640686bd0bef5d27a8854f633aff80cbcd9caf8b6b",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      785
+    ]
+  },
+  {
+    "id": "cc646febee0b9c22",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.3546875,
+          0.28125,
+          0.6484375,
+          0.62291664
+        ]
+      ],
+      "person": [
+        [
+          0.6265625,
+          0.26875,
+          0.765625,
+          0.63958335
+        ]
+      ]
+    },
+    "author": "Jo Jakeman",
+    "source": "https://www.flickr.com/photos/jojakeman/2937140281",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Horse Whisperer",
+    "sha256": "581a7d2a4bedd79075de64639c29a11e5311e995db052bf44f699003d7f0e92d",
+    "split": "train",
+    "riding": false,
+    "size": [
+      1024,
+      768
+    ]
+  },
+  {
+    "id": "ce220e3b5d455612",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.0,
+          0.37945494,
+          0.9984448,
+          0.9958071
+        ]
+      ],
+      "person": [
+        [
+          0.5598756,
+          0.18867925,
+          0.9051322,
+          1.0
+        ]
+      ]
+    },
+    "author": "FaceMePLS",
+    "source": "https://www.flickr.com/photos/faceme/468760280",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "ADO Den Haag ‘The Farewell Game’",
+    "sha256": "19013ebbd1d57c17c403044dceef52e640d432dd98d5a270b660670cf609f914",
+    "split": "test",
+    "riding": false,
+    "size": [
+      1024,
+      759
+    ]
+  },
+  {
+    "id": "cf13fbb4095a9431",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.09166667,
+          0.384375,
+          0.77708334,
+          0.728125
+        ]
+      ],
+      "person": [
+        [
+          0.12708333,
+          0.075,
+          0.5208333,
+          0.728125
+        ]
+      ]
+    },
+    "author": "Henrik Moltke",
+    "source": "https://www.flickr.com/photos/henrikmoltke/8831509780",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Final race prep - Hamburg Copenhagen",
+    "sha256": "34a067c0415aa59f3c5d2434f2dda7cca1c5199d33fb38bad5a4e9a7ed2aca59",
+    "split": "train",
+    "riding": false,
+    "size": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "ec724ef6386c46fd",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.0,
+          0.24447717,
+          0.85587585,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.019955654,
+          0.05743741,
+          0.37472284,
+          0.7776141
+        ],
+        [
+          0.45898005,
+          0.06921944,
+          0.9955654,
+          0.9926362
+        ]
+      ]
+    },
+    "author": "U.S. Army Europe Images",
+    "source": "https://www.flickr.com/photos/usarmyeurope_images/7684531602",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Soldier Ride 2012 Bike Fitting",
+    "sha256": "f60b75f6601a2a3418cf9c32ad94a71894f0af17a309acee3e66d15d9028d594",
+    "split": "test",
+    "riding": false,
+    "size": [
+      681,
+      1024
+    ]
+  },
+  {
+    "id": "ee38f9fdcc1e2cab",
+    "object": "horse",
+    "boxes": {
+      "horse": [
+        [
+          0.31588447,
+          0.32129964,
+          0.8501805,
+          0.8953069
+        ]
+      ],
+      "person": [
+        [
+          0.51083034,
+          0.13176896,
+          0.69133574,
+          0.57942235
+        ]
+      ]
+    },
+    "author": "Blast Brand",
+    "source": "https://www.flickr.com/photos/blastphotos/6061326973",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Pre-race warmups.",
+    "sha256": "c716a34122fadbe2aeea4ec3ae6b99e7ac0ea6b406dc5e8df1b0b4c8afbe76fc",
+    "split": "test",
+    "riding": true,
+    "size": [
+      768,
+      768
+    ]
+  },
+  {
+    "id": "f4b9c2e7fc51e2fd",
+    "object": "bicycle",
+    "boxes": {
+      "bicycle": [
+        [
+          0.18876755,
+          0.52609605,
+          0.6131045,
+          1.0
+        ]
+      ],
+      "person": [
+        [
+          0.24492979,
+          0.0,
+          0.5881435,
+          0.9665971
+        ]
+      ]
+    },
+    "author": "Hagbard_",
+    "source": "https://www.flickr.com/photos/hagbard/6602054623",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Lenkstabilität",
+    "sha256": "0b78a6cba412be2de1801769d92fb8b08d13ca00e6ada503236cd813570b1eb3",
+    "split": "test",
+    "riding": false,
+    "size": [
+      1024,
+      765
+    ]
+  }
+]

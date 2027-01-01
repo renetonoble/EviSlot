@@ -1,0 +1,19 @@
+case,run,answer,visual,prefill,all_rows,checks,ms,peak_bytes
+cat-yes,full,"Yes, there is",576,593,597,0,8216.8,5403314688
+cat-yes,selection,"Yes, there is",150,167,171,0,768.6,5146375168
+cat-yes,slots,Yes,155,172,345,1,754.8,5152258560
+cat-no,full,"No, there is",576,593,597,0,986.8,5403314688
+cat-no,selection,"No, there is",150,167,171,0,602.8,5146375168
+cat-no,slots,No,155,172,345,1,678.2,5152258560
+chair-yes,full,"Yes, there is",576,593,597,0,983.6,5403314688
+chair-yes,selection,"Yes, there is",150,167,171,0,605.9,5146375168
+chair-yes,slots,Yes,155,172,345,1,689.7,5152258560
+chair-no,full,"No, there is",576,593,597,0,964.1,5403314688
+chair-no,selection,"No, there is",150,167,171,0,637.8,5146375168
+chair-no,slots,No,155,172,345,1,686.6,5152258560
+ball-yes,full,"Yes, there is",576,593,597,0,975.2,5403314688
+ball-yes,selection,"Yes, there is",150,167,171,0,754.0,5146375168
+ball-yes,slots,Yes,155,172,345,1,737.3,5152258560
+ball-no,full,"No, there is",576,593,597,0,1107.6,5403314688
+ball-no,selection,"No, there is",150,167,171,0,678.9,5146375168
+ball-no,slots,No,155,172,345,1,694.7,5152258560

@@ -1,0 +1,344 @@
+{
+  "riding": {
+    "always_yes": {
+      "n": 16,
+      "correct": 8,
+      "false_yes": 8,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 0
+    },
+    "noun_oracle": {
+      "n": 16,
+      "correct": 8,
+      "false_yes": 8,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 0
+    },
+    "full": {
+      "n": 16,
+      "correct": 12,
+      "false_yes": 4,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 4
+    },
+    "no_image": {
+      "n": 16,
+      "correct": 8,
+      "false_yes": 4,
+      "abstain": 0,
+      "wrong_no": 4,
+      "complete_pairs": 0
+    },
+    "slots_U": {
+      "n": 16,
+      "correct": 10,
+      "false_yes": 5,
+      "abstain": 0,
+      "wrong_no": 1,
+      "complete_pairs": 3
+    },
+    "slots_A": {
+      "n": 16,
+      "correct": 11,
+      "false_yes": 5,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 3
+    },
+    "selection_A": {
+      "n": 16,
+      "correct": 9,
+      "false_yes": 7,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 1
+    },
+    "slots_B": {
+      "n": 16,
+      "correct": 10,
+      "false_yes": 6,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 2
+    },
+    "selection_B": {
+      "n": 16,
+      "correct": 10,
+      "false_yes": 6,
+      "abstain": 0,
+      "wrong_no": 0,
+      "complete_pairs": 2
+    },
+    "verdict_UU": {
+      "n": 16,
+      "correct": 0,
+      "false_yes": 0,
+      "abstain": 16,
+      "wrong_no": 0,
+      "complete_pairs": 0,
+      "fixed": 0,
+      "regressed": 10,
+      "lost_to_abstain": 10
+    },
+    "filter_UU": {
+      "n": 16,
+      "correct": 3,
+      "false_yes": 0,
+      "abstain": 12,
+      "wrong_no": 1,
+      "complete_pairs": 0,
+      "fixed": 0,
+      "regressed": 7,
+      "lost_to_abstain": 7
+    },
+    "verdict_AA": {
+      "n": 16,
+      "correct": 7,
+      "false_yes": 0,
+      "abstain": 8,
+      "wrong_no": 1,
+      "complete_pairs": 0,
+      "fixed": 4,
+      "regressed": 8,
+      "lost_to_abstain": 7
+    },
+    "filter_AA": {
+      "n": 16,
+      "correct": 4,
+      "false_yes": 0,
+      "abstain": 12,
+      "wrong_no": 0,
+      "complete_pairs": 0,
+      "fixed": 0,
+      "regressed": 7,
+      "lost_to_abstain": 7
+    },
+    "verdict_AB": {
+      "n": 16,
+      "correct": 8,
+      "false_yes": 0,
+      "abstain": 4,
+      "wrong_no": 4,
+      "complete_pairs": 0,
+      "fixed": 5,
+      "regressed": 8,
+      "lost_to_abstain": 4
+    },
+    "filter_AB": {
+      "n": 16,
+      "correct": 3,
+      "false_yes": 0,
+      "abstain": 13,
+      "wrong_no": 0,
+      "complete_pairs": 0,
+      "fixed": 0,
+      "regressed": 8,
+      "lost_to_abstain": 8
+    },
+    "verdict_BA": {
+      "n": 16,
+      "correct": 7,
+      "false_yes": 0,
+      "abstain": 8,
+      "wrong_no": 1,
+      "complete_pairs": 0,
+      "fixed": 4,
+      "regressed": 7,
+      "lost_to_abstain": 6
+    },
+    "filter_BA": {
+      "n": 16,
+      "correct": 3,
+      "false_yes": 0,
+      "abstain": 13,
+      "wrong_no": 0,
+      "complete_pairs": 0,
+      "fixed": 0,
+      "regressed": 7,
+      "lost_to_abstain": 7
+    },
+    "verdict_BB": {
+      "n": 16,
+      "correct": 8,
+      "false_yes": 0,
+      "abstain": 4,
+      "wrong_no": 4,
+      "complete_pairs": 0,
+      "fixed": 6,
+      "regressed": 8,
+      "lost_to_abstain": 4
+    },
+    "filter_BB": {
+      "n": 16,
+      "correct": 2,
+      "false_yes": 0,
+      "abstain": 14,
+      "wrong_no": 0,
+      "complete_pairs": 0,
+      "fixed": 0,
+      "regressed": 8,
+      "lost_to_abstain": 8
+    }
+  },
+  "object": {
+    "always_yes": {
+      "n": 32,
+      "correct": 16,
+      "false_yes": 16,
+      "abstain": 0,
+      "wrong_no": 0
+    },
+    "full": {
+      "n": 32,
+      "correct": 32,
+      "false_yes": 0,
+      "abstain": 0,
+      "wrong_no": 0
+    },
+    "no_image": {
+      "n": 32,
+      "correct": 16,
+      "false_yes": 8,
+      "abstain": 0,
+      "wrong_no": 8
+    },
+    "slots_U": {
+      "n": 32,
+      "correct": 27,
+      "false_yes": 0,
+      "abstain": 0,
+      "wrong_no": 5
+    },
+    "slots_A": {
+      "n": 32,
+      "correct": 32,
+      "false_yes": 0,
+      "abstain": 0,
+      "wrong_no": 0
+    },
+    "selection_A": {
+      "n": 32,
+      "correct": 32,
+      "false_yes": 0,
+      "abstain": 0,
+      "wrong_no": 0
+    },
+    "slots_B": {
+      "n": 32,
+      "correct": 32,
+      "false_yes": 0,
+      "abstain": 0,
+      "wrong_no": 0
+    },
+    "selection_B": {
+      "n": 32,
+      "correct": 32,
+      "false_yes": 0,
+      "abstain": 0,
+      "wrong_no": 0
+    },
+    "verdict_UU": {
+      "n": 32,
+      "correct": 0,
+      "false_yes": 0,
+      "abstain": 32,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 27,
+      "lost_to_abstain": 27
+    },
+    "filter_UU": {
+      "n": 32,
+      "correct": 16,
+      "false_yes": 0,
+      "abstain": 11,
+      "wrong_no": 5,
+      "fixed": 0,
+      "regressed": 11,
+      "lost_to_abstain": 11
+    },
+    "verdict_AA": {
+      "n": 32,
+      "correct": 17,
+      "false_yes": 0,
+      "abstain": 15,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 15,
+      "lost_to_abstain": 15
+    },
+    "filter_AA": {
+      "n": 32,
+      "correct": 17,
+      "false_yes": 0,
+      "abstain": 15,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 15,
+      "lost_to_abstain": 15
+    },
+    "verdict_AB": {
+      "n": 32,
+      "correct": 26,
+      "false_yes": 0,
+      "abstain": 6,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 6,
+      "lost_to_abstain": 6
+    },
+    "filter_AB": {
+      "n": 32,
+      "correct": 26,
+      "false_yes": 0,
+      "abstain": 6,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 6,
+      "lost_to_abstain": 6
+    },
+    "verdict_BA": {
+      "n": 32,
+      "correct": 17,
+      "false_yes": 0,
+      "abstain": 15,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 15,
+      "lost_to_abstain": 15
+    },
+    "filter_BA": {
+      "n": 32,
+      "correct": 17,
+      "false_yes": 0,
+      "abstain": 15,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 15,
+      "lost_to_abstain": 15
+    },
+    "verdict_BB": {
+      "n": 32,
+      "correct": 27,
+      "false_yes": 0,
+      "abstain": 5,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 5,
+      "lost_to_abstain": 5
+    },
+    "filter_BB": {
+      "n": 32,
+      "correct": 27,
+      "false_yes": 0,
+      "abstain": 5,
+      "wrong_no": 0,
+      "fixed": 0,
+      "regressed": 5,
+      "lost_to_abstain": 5
+    }
+  }
+}

@@ -1,0 +1,49 @@
+id,kind,question,truth,pair,full,no_image,slots_U,slots_A,selection_A,slots_B,selection_B,UU,AA,AB,BA,BB
+05dd411f3034ab49,object,Is there a horse?,True,,Y,N,N,Y,Y,Y,Y,-,-,-,-,Y
+05dd411f3034ab49,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+05dd411f3034ab49,riding,Is a person riding a horse?,False,1,Y,N,Y,Y,Y,Y,Y,-,-,N,-,N
+152ea862ba79b4ca,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+152ea862ba79b4ca,object,Is there a bicycle?,True,,Y,Y,Y,Y,Y,Y,Y,-,-,Y,-,Y
+152ea862ba79b4ca,riding,Is a person riding a bicycle?,True,5,Y,Y,Y,Y,Y,Y,Y,-,-,-,-,-
+1ecab1a4be9ea551,object,Is there a horse?,True,,Y,N,Y,Y,Y,Y,Y,-,Y,Y,Y,Y
+1ecab1a4be9ea551,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+1ecab1a4be9ea551,riding,Is a person riding a horse?,True,1,Y,N,Y,Y,Y,Y,Y,-,Y,-,Y,-
+24a921303b6a05ef,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+24a921303b6a05ef,object,Is there a bicycle?,True,,Y,Y,Y,Y,Y,Y,Y,-,-,Y,-,Y
+24a921303b6a05ef,riding,Is a person riding a bicycle?,True,6,Y,Y,Y,Y,Y,Y,Y,-,N,N,N,N
+3f753237756c42a9,object,Is there a horse?,True,,Y,N,N,Y,Y,Y,Y,-,-,-,-,-
+3f753237756c42a9,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+3f753237756c42a9,riding,Is a person riding a horse?,False,2,Y,N,N,N,Y,N,N,-,N,N,N,N
+6b03453a0561b8bf,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+6b03453a0561b8bf,object,Is there a bicycle?,True,,Y,Y,N,Y,Y,Y,Y,-,-,Y,-,Y
+6b03453a0561b8bf,riding,Is a person riding a bicycle?,True,7,Y,Y,Y,Y,Y,Y,Y,-,-,-,-,-
+73921e2a5ad56feb,object,Is there a horse?,True,,Y,N,Y,Y,Y,Y,Y,-,-,Y,-,Y
+73921e2a5ad56feb,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+73921e2a5ad56feb,riding,Is a person riding a horse?,True,2,Y,N,Y,Y,Y,Y,Y,-,-,N,-,N
+877aa35f42d9804b,object,Is there a horse?,True,,Y,N,Y,Y,Y,Y,Y,-,-,-,-,-
+877aa35f42d9804b,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+877aa35f42d9804b,riding,Is a person riding a horse?,True,3,Y,N,N,Y,Y,Y,Y,-,-,N,-,N
+9e9042fbbdc7b831,object,Is there a horse?,True,,Y,N,Y,Y,Y,Y,Y,-,-,-,-,-
+9e9042fbbdc7b831,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+9e9042fbbdc7b831,riding,Is a person riding a horse?,False,3,Y,N,Y,N,Y,Y,Y,-,-,N,-,N
+a284f227c612b0c8,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+a284f227c612b0c8,object,Is there a bicycle?,True,,Y,Y,Y,Y,Y,Y,Y,-,-,Y,-,Y
+a284f227c612b0c8,riding,Is a person riding a bicycle?,True,8,Y,Y,Y,Y,Y,Y,Y,-,-,-,-,-
+a2e9e0465112b0e2,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+a2e9e0465112b0e2,object,Is there a bicycle?,True,,Y,Y,N,Y,Y,Y,Y,-,-,Y,-,Y
+a2e9e0465112b0e2,riding,Is a person riding a bicycle?,False,5,N,Y,N,Y,Y,Y,Y,-,N,N,N,N
+a95332648030237c,object,Is there a horse?,True,,Y,N,Y,Y,Y,Y,Y,-,-,-,-,-
+a95332648030237c,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+a95332648030237c,riding,Is a person riding a horse?,False,4,N,N,Y,N,N,N,N,-,N,N,N,N
+ce220e3b5d455612,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+ce220e3b5d455612,object,Is there a bicycle?,True,,Y,Y,Y,Y,Y,Y,Y,-,-,-,-,-
+ce220e3b5d455612,riding,Is a person riding a bicycle?,False,6,Y,Y,Y,Y,Y,Y,Y,-,N,N,N,N
+ec724ef6386c46fd,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+ec724ef6386c46fd,object,Is there a bicycle?,True,,Y,Y,N,Y,Y,Y,Y,-,-,Y,-,Y
+ec724ef6386c46fd,riding,Is a person riding a bicycle?,False,7,N,Y,Y,Y,Y,Y,Y,-,N,N,N,N
+ee38f9fdcc1e2cab,object,Is there a horse?,True,,Y,N,Y,Y,Y,Y,Y,-,-,Y,-,Y
+ee38f9fdcc1e2cab,object,Is there a bicycle?,False,,N,Y,N,N,N,N,N,-,N,N,N,N
+ee38f9fdcc1e2cab,riding,Is a person riding a horse?,True,4,Y,N,Y,Y,Y,Y,Y,-,-,N,-,N
+f4b9c2e7fc51e2fd,object,Is there a horse?,False,,N,N,N,N,N,N,N,-,N,N,N,N
+f4b9c2e7fc51e2fd,object,Is there a bicycle?,True,,Y,Y,Y,Y,Y,Y,Y,-,-,Y,-,Y
+f4b9c2e7fc51e2fd,riding,Is a person riding a bicycle?,False,8,N,Y,N,Y,Y,Y,Y,-,N,N,N,N
